@@ -1,0 +1,4 @@
+anthropic>=0.40.0
+scikit-learn>=1.3
+numpy
+pypdf        # optional: only needed to ingest PDF files
